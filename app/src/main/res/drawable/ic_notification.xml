@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 通知小图标:Trine 标志;状态栏只显示形状,颜色由系统决定 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M3.5,6H11.2C13.5,6 13.8,9.5 16.2,12M3.5,12H16.2M3.5,18H11.2C13.5,18 13.8,14.5 16.2,12M17.8,8.4A3.6,3.6 0,1 1,17.8,15.6A3.6,3.6 0,1 1,17.8,8.4" />
+</vector>

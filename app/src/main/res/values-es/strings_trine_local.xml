@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desk_reply_failed_reason">No se pudo responder ahora: %1$s</string>
+    <string name="dev_yolo">Modo YOLO</string>
+    <string name="dev_yolo_sub">Si se activa, Trine omite todas las comprobaciones de permisos y ejecuta las acciones directamente, incluidos pagos, envíos y borrados. Al desactivarlo vuelven las confirmaciones normales.</string>
+    <string name="drawer_limited_controls">El chat está disponible; controlar apps del teléfono requiere Accesibilidad</string>
+    <string name="phone_local_power_group">Seguir funcionando sin Wi-Fi</string>
+    <string name="phone_local_power_title">Usar un puerto ADB local hasta el próximo reinicio</string>
+    <string name="phone_local_power_sub">Tras la próxima conexión de depuración inalámbrica, Trine cambia adbd a un puerto TCP aleatorio y se conecta mediante 127.0.0.1. El puerto sigue requiriendo la clave ADB emparejada; desactívalo en redes no confiables.</string>
+    <string name="phone_local_power_active">Activo en 127.0.0.1:%1$d durante este arranque. Desconectar el Wi-Fi ya no detiene el asistente del teléfono.</string>
+    <string name="phone_local_power_waiting">Activado. Se aplicará tras la próxima conexión de depuración inalámbrica.</string>
+    <string name="phone_local_power_busy">Cambiando adbd al puerto local…</string>
+    <string name="phone_local_power_failed">El último cambio falló. Trine volverá a intentarlo en la próxima conexión con el asistente del teléfono.</string>
+    <string name="phone_local_power_failed_reason">El último cambio falló: %1$s</string>
+    <string name="phone_local_power_close_failed">No se pudo cerrar el puerto ADB local. Reinicia el teléfono para eliminarlo.</string>
+    <string name="phone_local_power_hotspot_action">Recuperar con un punto de acceso local temporal</string>
+    <string name="phone_local_power_hotspot_sub">Crea una red Wi-Fi solo local durante cerca de un minuto, restaura el asistente del teléfono y la cierra. Se necesita permiso de dispositivos cercanos.</string>
+    <string name="phone_local_power_authorize_action">Permitir depuración USB y reintentar</string>
+    <string name="phone_local_power_authorize_sub">Android podría mostrar una vez “¿Permitir depuración USB?” para este puerto ADB local. Acéptalo y luego pulsa aquí.</string>
+    <string name="phone_local_power_footer">Esto dura el arranque actual. Tras reiniciar, conéctate una vez a cualquier Wi-Fi o punto de acceso y Trine lo activará de nuevo. Desactivar el interruptor también pide a adbd volver al modo USB.</string>
+</resources>

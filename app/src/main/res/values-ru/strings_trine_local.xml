@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desk_reply_failed_reason">Не удалось ответить сейчас: %1$s</string>
+    <string name="dev_yolo">Режим YOLO</string>
+    <string name="dev_yolo_sub">Когда включено, Trine пропускает все проверки разрешений и выполняет действия напрямую, включая оплату, отправку и удаление. После выключения обычные подтверждения возвращаются.</string>
+    <string name="drawer_limited_controls">Чат доступен; для управления приложениями телефона нужна Специальные возможности</string>
+    <string name="phone_local_power_group">Работать без Wi-Fi</string>
+    <string name="phone_local_power_title">Использовать локальный порт ADB до следующей перезагрузки</string>
+    <string name="phone_local_power_sub">После следующего подключения отладки по Wi-Fi Trine переключит adbd на случайный TCP-порт и подключится через 127.0.0.1. Порт по-прежнему требует сопряжённый ключ ADB; отключайте это в недоверенных сетях.</string>
+    <string name="phone_local_power_active">Активно на 127.0.0.1:%1$d до перезагрузки. Отключение Wi-Fi больше не останавливает помощник телефона.</string>
+    <string name="phone_local_power_waiting">Включено. Вступит в силу после следующего подключения отладки по Wi-Fi.</string>
+    <string name="phone_local_power_busy">Переключение adbd на локальный порт…</string>
+    <string name="phone_local_power_failed">Последнее переключение не удалось. Trine повторит попытку при следующем подключении помощника телефона.</string>
+    <string name="phone_local_power_failed_reason">Последнее переключение не удалось: %1$s</string>
+    <string name="phone_local_power_close_failed">Не удалось закрыть локальный порт ADB. Перезагрузите телефон, чтобы удалить его.</string>
+    <string name="phone_local_power_hotspot_action">Восстановить через временную локальную точку доступа</string>
+    <string name="phone_local_power_hotspot_sub">Создаёт локальную сеть Wi-Fi примерно на минуту, восстанавливает помощник телефона и закрывает её. Нужно разрешение для устройств поблизости.</string>
+    <string name="phone_local_power_authorize_action">Разрешить отладку по USB и повторить</string>
+    <string name="phone_local_power_authorize_sub">Android может один раз показать «Разрешить отладку по USB?» для этого локального порта ADB. Примите запрос, затем нажмите здесь.</string>
+    <string name="phone_local_power_footer">Это действует до текущей перезагрузки телефона. После перезапуска один раз подключитесь к любой сети Wi-Fi или точке доступа, и Trine включит это снова. Выключение переключателя также возвращает adbd в режим USB.</string>
+</resources>

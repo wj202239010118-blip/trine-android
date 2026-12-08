@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desk_reply_failed_reason">تعذّر الرد الآن: %1$s</string>
+    <string name="dev_yolo">وضع YOLO</string>
+    <string name="dev_yolo_sub">عند التفعيل يتجاوز Trine جميع فحوص الأذونات وينفّذ الإجراءات مباشرة، بما في ذلك الدفع والإرسال والحذف. وعند الإيقاف تعود التأكيدات العادية.</string>
+    <string name="drawer_limited_controls">الدردشة جاهزة؛ التحكم في تطبيقات الهاتف يحتاج إلى إمكانية الوصول</string>
+    <string name="phone_local_power_group">متابعة العمل دون Wi-Fi</string>
+    <string name="phone_local_power_title">استخدام منفذ ADB محلي حتى إعادة التشغيل التالية</string>
+    <string name="phone_local_power_sub">بعد اتصال تصحيح الأخطاء اللاسلكي التالي، سيحوّل Trine برنامج adbd إلى منفذ TCP عشوائي ويتصل عبر 127.0.0.1. لا يزال المنفذ يتطلب مفتاح ADB المقترن؛ أوقف هذا الخيار على الشبكات غير الموثوقة.</string>
+    <string name="phone_local_power_active">نشط على 127.0.0.1:%1$d خلال جلسة التشغيل هذه. لن يؤدي فصل Wi-Fi بعد الآن إلى إيقاف مساعد الهاتف.</string>
+    <string name="phone_local_power_waiting">مفعّل. سيبدأ العمل بعد اتصال تصحيح الأخطاء اللاسلكي التالي.</string>
+    <string name="phone_local_power_busy">جارٍ تحويل adbd إلى المنفذ المحلي…</string>
+    <string name="phone_local_power_failed">فشل التحويل الأخير. سيعيد Trine المحاولة عند اتصال مساعد الهاتف التالي.</string>
+    <string name="phone_local_power_failed_reason">فشل التحويل الأخير: %1$s</string>
+    <string name="phone_local_power_close_failed">تعذّر إغلاق منفذ ADB المحلي. أعد تشغيل الهاتف لإزالته.</string>
+    <string name="phone_local_power_hotspot_action">الاستعادة بنقطة اتصال محلية مؤقتة</string>
+    <string name="phone_local_power_hotspot_sub">ينشئ شبكة Wi-Fi محلية فقط لمدة دقيقة تقريبًا، ويستعيد مساعد الهاتف ثم يغلقها. يلزم إذن الأجهزة القريبة.</string>
+    <string name="phone_local_power_authorize_action">السماح بتصحيح USB ثم إعادة المحاولة</string>
+    <string name="phone_local_power_authorize_sub">قد يعرض Android مرة واحدة «السماح بتصحيح USB؟» لهذا المنفذ المحلي. اقبل الطلب ثم اضغط هنا.</string>
+    <string name="phone_local_power_footer">يستمر هذا حتى إعادة تشغيل الهاتف الحالية. بعد إعادة التشغيل، اتصل مرة واحدة بأي Wi-Fi أو نقطة اتصال وسيعيد Trine تفعيله. إيقاف المفتاح يطلب أيضًا من adbd العودة إلى وضع USB.</string>
+</resources>

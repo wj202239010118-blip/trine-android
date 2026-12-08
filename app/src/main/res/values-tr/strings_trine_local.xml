@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desk_reply_failed_reason">Şu anda yanıt verilemedi: %1$s</string>
+    <string name="dev_yolo">YOLO modu</string>
+    <string name="dev_yolo_sub">Açıldığında Trine tüm izin denetimlerini atlar ve ödeme, gönderme ve silme dahil işlemleri doğrudan çalıştırır. Kapatıldığında normal onaylar geri gelir.</string>
+    <string name="drawer_limited_controls">Sohbet hazır; telefon uygulamalarını kontrol etmek için Erişilebilirlik gerekir</string>
+    <string name="phone_local_power_group">Wi-Fi olmadan çalışmaya devam et</string>
+    <string name="phone_local_power_title">Bir sonraki yeniden başlatmaya kadar yerel ADB bağlantı noktası kullan</string>
+    <string name="phone_local_power_sub">Bir sonraki kablosuz hata ayıklama bağlantısından sonra Trine, adbd\'yi rastgele bir TCP bağlantı noktasına geçirir ve 127.0.0.1 üzerinden bağlanır. Bağlantı noktası yine eşleştirilmiş ADB anahtarı gerektirir; güvenilmeyen ağlarda bunu kapatın.</string>
+    <string name="phone_local_power_active">Bu açılışta 127.0.0.1:%1$d üzerinde etkin. Wi-Fi bağlantısını kesmek artık telefon yardımcısını durdurmaz.</string>
+    <string name="phone_local_power_waiting">Etkinleştirildi. Bir sonraki kablosuz hata ayıklama bağlantısından sonra geçerli olur.</string>
+    <string name="phone_local_power_busy">adbd yerel bağlantı noktasına geçiriliyor…</string>
+    <string name="phone_local_power_failed">Son geçiş başarısız oldu. Trine bir sonraki telefon yardımcısı bağlantısında yeniden deneyecek.</string>
+    <string name="phone_local_power_failed_reason">Son geçiş başarısız oldu: %1$s</string>
+    <string name="phone_local_power_close_failed">Yerel ADB bağlantı noktası kapatılamadı. Kaldırmak için telefonu yeniden başlatın.</string>
+    <string name="phone_local_power_hotspot_action">Geçici yerel erişim noktasıyla kurtar</string>
+    <string name="phone_local_power_hotspot_sub">Yaklaşık bir dakika yalnızca yerel bir Wi-Fi ağı oluşturur, telefon yardımcısını geri yükler ve sonra kapatır. Yakındaki cihazlar izni gerekir.</string>
+    <string name="phone_local_power_authorize_action">USB hata ayıklamaya izin ver ve yeniden dene</string>
+    <string name="phone_local_power_authorize_sub">Android bu yerel ADB bağlantı noktası için bir kez “USB hata ayıklamaya izin verilsin mi?” gösterebilir. Kabul edin, sonra buraya dokunun.</string>
+    <string name="phone_local_power_footer">Bu ayar telefonun mevcut açılışı boyunca sürer. Yeniden başlattıktan sonra herhangi bir Wi-Fi veya erişim noktasına bir kez bağlanın; Trine yeniden etkinleştirir. Anahtarı kapatmak adbd\'den USB moduna dönmesini de ister.</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desk_reply_failed_reason">返信できませんでした：%1$s</string>
+    <string name="dev_yolo">YOLO モード</string>
+    <string name="dev_yolo_sub">オンにすると、Trine は権限確認をすべて省略し、支払い・送信・削除も含めて直接実行します。オフに戻すと通常の確認が復元されます。</string>
+    <string name="drawer_limited_controls">チャットは利用できます。スマホアプリの操作にはユーザー補助が必要です</string>
+    <string name="phone_local_power_group">Wi-Fi なしでも動作を続ける</string>
+    <string name="phone_local_power_title">次回再起動までローカル ADB ポートを使用</string>
+    <string name="phone_local_power_sub">次回ワイヤレス デバッグに接続した後、Trine は adbd をランダムな TCP ポートへ切り替え、127.0.0.1 経由で接続します。ペア設定済みの ADB キーは引き続き必要です。信頼できないネットワークではオフにしてください。</string>
+    <string name="phone_local_power_active">この起動中は 127.0.0.1:%1$d で有効です。Wi-Fi を切断してもスマホヘルパーは停止しません。</string>
+    <string name="phone_local_power_waiting">有効です。次回ワイヤレス デバッグに接続した後に反映されます。</string>
+    <string name="phone_local_power_busy">adbd をローカルポートへ切り替えています…</string>
+    <string name="phone_local_power_failed">前回の切り替えに失敗しました。次回スマホヘルパーへ接続したときに再試行します。</string>
+    <string name="phone_local_power_failed_reason">前回の切り替えに失敗しました：%1$s</string>
+    <string name="phone_local_power_close_failed">ローカル ADB ポートを閉じられませんでした。スマホを再起動すると解除されます。</string>
+    <string name="phone_local_power_hotspot_action">一時的なローカルホットスポットで復旧</string>
+    <string name="phone_local_power_hotspot_sub">約 1 分間のローカル専用 Wi-Fi を作成し、スマホヘルパーを復旧してから閉じます。付近のデバイス権限が必要です。</string>
+    <string name="phone_local_power_authorize_action">USB デバッグを許可して再試行</string>
+    <string name="phone_local_power_authorize_sub">このローカル ADB ポートについて「USB デバッグを許可しますか？」が一度表示される場合があります。許可してからここをタップしてください。</string>
+    <string name="phone_local_power_footer">この設定は今回のスマホ起動中だけ有効です。再起動後は Wi-Fi またはホットスポットへ一度接続すると再び有効になります。スイッチをオフにすると adbd は USB モードへ戻ります。</string>
+</resources>
