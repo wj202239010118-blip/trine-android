@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desk_reply_failed_reason">Tidak dapat membalas sekarang: %1$s</string>
+    <string name="dev_yolo">Mode YOLO</string>
+    <string name="dev_yolo_sub">Saat aktif, Trine melewati semua pemeriksaan izin dan menjalankan tindakan langsung, termasuk membayar, mengirim, dan menghapus. Saat dimatikan, konfirmasi normal kembali.</string>
+    <string name="drawer_limited_controls">Obrolan siap; kontrol aplikasi ponsel memerlukan Aksesibilitas</string>
+    <string name="phone_local_power_group">Tetap berjalan tanpa Wi-Fi</string>
+    <string name="phone_local_power_title">Gunakan port ADB lokal hingga mulai ulang berikutnya</string>
+    <string name="phone_local_power_sub">Setelah koneksi debug nirkabel berikutnya, Trine memindahkan adbd ke port TCP acak dan terhubung melalui 127.0.0.1. Port tetap memerlukan kunci ADB yang dipasangkan; matikan ini di jaringan tidak tepercaya.</string>
+    <string name="phone_local_power_active">Aktif di 127.0.0.1:%1$d selama boot ini. Memutus Wi-Fi tidak lagi menghentikan pembantu ponsel.</string>
+    <string name="phone_local_power_waiting">Diaktifkan. Akan berlaku setelah koneksi debug nirkabel berikutnya.</string>
+    <string name="phone_local_power_busy">Memindahkan adbd ke port lokal…</string>
+    <string name="phone_local_power_failed">Pemindahan terakhir gagal. Trine akan mencoba lagi pada koneksi pembantu ponsel berikutnya.</string>
+    <string name="phone_local_power_failed_reason">Pemindahan terakhir gagal: %1$s</string>
+    <string name="phone_local_power_close_failed">Port ADB lokal tidak dapat ditutup. Mulai ulang ponsel untuk menghapusnya.</string>
+    <string name="phone_local_power_hotspot_action">Pulihkan dengan hotspot lokal sementara</string>
+    <string name="phone_local_power_hotspot_sub">Membuat jaringan Wi-Fi khusus lokal sekitar satu menit, memulihkan pembantu ponsel, lalu menutupnya. Izin perangkat sekitar diperlukan.</string>
+    <string name="phone_local_power_authorize_action">Izinkan debug USB lalu coba lagi</string>
+    <string name="phone_local_power_authorize_sub">Android mungkin menampilkan “Izinkan debug USB?” satu kali untuk port ADB lokal ini. Terima, lalu ketuk di sini.</string>
+    <string name="phone_local_power_footer">Ini berlaku selama boot ponsel saat ini. Setelah mulai ulang, hubungkan sekali ke Wi-Fi atau hotspot apa pun dan Trine akan mengaktifkannya lagi. Mematikan sakelar juga meminta adbd kembali ke mode USB.</string>
+</resources>

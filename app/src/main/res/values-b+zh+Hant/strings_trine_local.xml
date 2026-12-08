@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desk_reply_failed_reason">剛才無法回覆：%1$s</string>
+    <string name="drawer_limited_controls">聊天可用；操作手機 App 需要無障礙權限</string>
+    <string name="phone_local_power_group">沒有 Wi-Fi 也能持續運作</string>
+    <string name="phone_local_power_title">本次重新開機前使用本機 ADB 連接埠</string>
+    <string name="phone_local_power_sub">下次連上無線偵錯後，Trine 會把 adbd 切換到隨機 TCP 連接埠，並透過 127.0.0.1 連線。仍需要已配對的 ADB 金鑰；在不受信任的網路上請關閉此功能。</string>
+    <string name="phone_local_power_active">本次開機期間使用 127.0.0.1:%1$d。中斷 Wi-Fi 後，手機助手仍可運作。</string>
+    <string name="phone_local_power_waiting">已啟用，會在下次連上無線偵錯後生效。</string>
+    <string name="phone_local_power_busy">正在把 adbd 切換到本機連接埠…</string>
+    <string name="phone_local_power_failed">上次切換失敗，Trine 會在下一次連上手機助手時重試。</string>
+    <string name="phone_local_power_failed_reason">上次切換失敗：%1$s</string>
+    <string name="phone_local_power_close_failed">無法關閉本機 ADB 連接埠；重新啟動手機即可移除。</string>
+    <string name="phone_local_power_hotspot_action">用臨時本機熱點恢復</string>
+    <string name="phone_local_power_hotspot_sub">建立約一分鐘的本機專用 Wi-Fi，恢復手機助手後再關閉。需要附近裝置權限。</string>
+    <string name="phone_local_power_authorize_action">允許 USB 偵錯後重試</string>
+    <string name="phone_local_power_authorize_sub">Android 可能為這個本機 ADB 連接埠顯示一次「允許 USB 偵錯？」；接受後再點這裡。</string>
+    <string name="phone_local_power_footer">此設定只在本次手機開機期間有效。重新啟動後，先連上任何 Wi-Fi 或熱點一次，Trine 就會重新啟用。關閉開關也會要求 adbd 回到 USB 模式。</string>
+</resources>

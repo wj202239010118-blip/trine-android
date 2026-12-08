@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Trine" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/trine_bg</item>
+    </style>
+    <color name="trine_bg">#0E0E10</color>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desk_reply_failed_reason">اکنون پاسخ داده نشد: %1$s</string>
+    <string name="dev_yolo">حالت YOLO</string>
+    <string name="dev_yolo_sub">وقتی روشن باشد، Trine همه بررسی‌های مجوز را نادیده می‌گیرد و اقدامات را مستقیم اجرا می‌کند، از جمله پرداخت، ارسال و حذف. با خاموش کردن، تأییدهای عادی برمی‌گردند.</string>
+    <string name="drawer_limited_controls">گفتگو آماده است؛ کنترل برنامه‌های گوشی به دسترسی‌پذیری نیاز دارد</string>
+    <string name="phone_local_power_group">ادامه کار بدون Wi-Fi</string>
+    <string name="phone_local_power_title">استفاده از درگاه ADB محلی تا راه‌اندازی مجدد بعدی</string>
+    <string name="phone_local_power_sub">پس از اتصال بعدی اشکال‌زدایی بی‌سیم، Trine برنامه adbd را به یک درگاه TCP تصادفی تغییر می‌دهد و از 127.0.0.1 متصل می‌شود. درگاه همچنان به کلید ADB جفت‌شده نیاز دارد؛ در شبکه‌های نامطمئن آن را خاموش کنید.</string>
+    <string name="phone_local_power_active">در این راه‌اندازی روی 127.0.0.1:%1$d فعال است. قطع Wi-Fi دیگر دستیار گوشی را متوقف نمی‌کند.</string>
+    <string name="phone_local_power_waiting">فعال شد. پس از اتصال بعدی اشکال‌زدایی بی‌سیم اعمال می‌شود.</string>
+    <string name="phone_local_power_busy">در حال تغییر adbd به درگاه محلی…</string>
+    <string name="phone_local_power_failed">تغییر آخر ناموفق بود. Trine در اتصال بعدی دستیار گوشی دوباره تلاش می‌کند.</string>
+    <string name="phone_local_power_failed_reason">تغییر آخر ناموفق بود: %1$s</string>
+    <string name="phone_local_power_close_failed">درگاه ADB محلی بسته نشد. گوشی را دوباره راه‌اندازی کنید تا حذف شود.</string>
+    <string name="phone_local_power_hotspot_action">بازیابی با هات‌اسپات محلی موقت</string>
+    <string name="phone_local_power_hotspot_sub">حدود یک دقیقه شبکه Wi-Fi فقط محلی می‌سازد، دستیار گوشی را بازیابی و سپس آن را می‌بندد. مجوز دستگاه‌های نزدیک لازم است.</string>
+    <string name="phone_local_power_authorize_action">اجازه اشکال‌زدایی USB و تلاش دوباره</string>
+    <string name="phone_local_power_authorize_sub">ممکن است Android برای این درگاه محلی یک بار «اجازه اشکال‌زدایی USB؟» را نشان دهد. آن را بپذیرید و سپس اینجا را بزنید.</string>
+    <string name="phone_local_power_footer">این تنظیم تا راه‌اندازی مجدد فعلی گوشی دوام دارد. پس از راه‌اندازی مجدد، یک بار به Wi-Fi یا هات‌اسپات وصل شوید تا Trine دوباره آن را فعال کند. خاموش کردن کلید نیز از adbd می‌خواهد به حالت USB برگردد.</string>
+</resources>
