@@ -100,11 +100,22 @@ async function main() {
   };
 
   await report('running', { result: '已领取，开始执行', detail: { task: task.id, phase: '执行中 · 已 0 秒' } });
+  // 只有显式 cmd: 前缀才当命令执行。自然语言任务必须交给真机执行器——
+  // 否则用户看到的是 "bash: <任务正文>: command not found"(实测 exit 127),
+  // 那既不是"执行失败",也不是"没有执行器",而是把任务当成了 shell。
+  const body = String(task.body || '').trim();
+  if (!body.startsWith('cmd:')) {
+    await report('failed', {
+      error: 'GitHub Actions 执行器只接受 cmd: 开头的命令任务;这条请派给手机或电脑',
+      errorCode: 'unsupported_by_gha',
+    });
+    return;
+  }
   if (!allowShell) {
     await report('failed', { error: 'this executor runs shell tasks only', errorCode: 'tool_denied' });
     return;
   }
-  const result = await runShell(String(task.body || 'true'), Math.max(30000, maxSeconds * 1000));
+  const result = await runShell(body.slice(4).trim() || 'true', Math.max(30000, maxSeconds * 1000));
   const ok = result.code === 0;
   await report(ok ? 'done' : 'failed', {
     result: ok ? result.out : '',
